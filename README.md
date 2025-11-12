@@ -12,3 +12,12 @@ It tracks campers, activities, and signups using Flask, SQLAlchemy, and Flask-Mi
 
 Run `flask run` after setting `FLASK_APP=server.app:create_app`.  
 The API runs at http://127.0.0.1:5000
+## Endpoints
+
+- GET /campers
+- GET /campers/<id>
+- POST /campers
+- PATCH /campers/<id>
+- GET /activities
+- DELETE /activities/<id>
+- POST /signups
