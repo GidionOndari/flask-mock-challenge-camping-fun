@@ -21,3 +21,9 @@ The API runs at http://127.0.0.1:5000
 - GET /activities
 - DELETE /activities/<id>
 - POST /signups
+### Example: GET /campers
+```json
+[
+  {"id": 1, "name": "Caitlin", "age": 8},
+  {"id": 2, "name": "Lizzie", "age": 9}
+]
