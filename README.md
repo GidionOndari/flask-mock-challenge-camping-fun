@@ -16,8 +16,8 @@ It tracks campers, activities, and signups using Flask, SQLAlchemy, and Flask-Mi
 ## Setup / Installation
 1. Clone the repository:
    ```bash
-   git clone [repository-link]
-   cd [repository-name]
+   git clone git@github.com:GidionOndari/flask-mock-challenge-camping-fun.git
+   cd flask-mock-challenge-camping-fun
    ```
 2. Create a virtual environment:
    ```bash
