@@ -8,3 +8,7 @@ It tracks campers, activities, and signups using Flask, SQLAlchemy, and Flask-Mi
 2. Create virtual environment: `python3 -m venv env`
 3. Activate: `source env/bin/activate` (Linux/Mac) or `.\\env\\Scripts\\activate` (Windows)
 4. Install dependencies: `pip install -r requirements.txt`
+## Running the API
+
+Run `flask run` after setting `FLASK_APP=server.app:create_app`.  
+The API runs at http://127.0.0.1:5000
