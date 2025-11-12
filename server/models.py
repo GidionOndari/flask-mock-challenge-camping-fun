@@ -1,5 +1,5 @@
 from .app import db
-
+#camper
 class Camper(db.Model):
     id = db.Column(db.Integer, primary_key=True)
     name = db.Column(db.String(50), nullable=False)
@@ -10,7 +10,7 @@ class Camper(db.Model):
     def to_dict(self):
         return {"id": self.id, "name": self.name, "age": self.age}
 
-
+#activities
 class Activity(db.Model):
     id = db.Column(db.Integer, primary_key=True)
     name = db.Column(db.String(100), nullable=False)
@@ -21,7 +21,7 @@ class Activity(db.Model):
     def to_dict(self):
         return {"id": self.id, "name": self.name, "difficulty": self.difficulty}
 
-
+#sign ups
 class Signup(db.Model):
     id = db.Column(db.Integer, primary_key=True)
     camper_id = db.Column(db.Integer, db.ForeignKey("camper.id"), nullable=False)
